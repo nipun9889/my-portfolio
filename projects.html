@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects | Nipun Sahu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .projects-section {
+            min-height: 100vh;
+            padding: 120px 8% 60px;
+        }
+
+        .projects-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .projects-heading h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .projects-heading p {
+            color: #888;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .project-card {
+            padding: 25px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: #00c9a7;
+        }
+
+        .project-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 12px;
+            color: #00c9a7;
+            margin-bottom: 20px;
+        }
+
+        .project-image {
+            width: 100%;
+            height: 170px;
+            background: #263b3a;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .project-image span {
+            font-size: 55px;
+        }
+
+        .project-card h2 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #aaa;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .project-tech {
+            color: #00c9a7;
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        .project-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #00c9a7;
+            color: #071b19;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .project-btn:hover {
+            background: white;
+        }
+
+        @media(max-width: 600px) {
+            .projects-section {
+                padding: 100px 5% 40px;
+            }
+
+            .projects-heading h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <h2>Nipun Sahu</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="education.html">Education</a>
+            <a href="certificates.html">Certificates</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section">
+
+        <div class="projects-heading">
+            <h1>My Projects</h1>
+            <p>Some of my work and practical projects</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+
+                <div class="project-top">
+                    <span>PROJECT 01</span>
+                    <span>WEB DEVELOPMENT</span>
+                </div>
+
+                <div class="project-image">
+                    <span>🏗️</span>
+                </div>
+
+                <h2>Building Material Website</h2>
+
+                <p>
+                    A professional website for a building
+                    material and construction business.
+                    It helps customers explore construction
+                    materials and business information.
+                </p>
+
+                <div class="project-tech">
+                    HTML / CSS / JavaScript
+                </div>
+
+                <a class="project-btn"
+                   href="https://github.com/nipun9889/building-website"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View on GitHub →
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <div class="project-top">
+                    <span>PROJECT 02</span>
+                    <span>PROGRAMMING</span>
+                </div>
+
+                <div class="project-image">
+                    <span>💻</span>
+                </div>
+
+                <h2>C++ Programs</h2>
+
+                <p>
+                    A collection of C++ programming
+                    practice programs based on
+                    object-oriented programming concepts.
+                </p>
+
+                <div class="project-tech">
+                    C++ / OOP
+                </div>
+
+                <a class="project-btn"
+                   href="https://github.com/nipun9889"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View GitHub Profile →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

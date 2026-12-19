@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nipun Sahu | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">NS<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="contact.html">Contact</a>
+                
+            </div>
+
+            <a href="#contact" class="nav-btn">Let's Talk ↗</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tag">HELLO WORLD! I'M NIPUN</p>
+
+            <h1>
+                Turning ideas<br>
+                into <span>digital</span><br>
+                experiences.
+            </h1>
+
+            <p class="intro">
+                I'm a Computer Science student passionate about
+                technology, programming and creating modern
+                digital experiences.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="primary-btn">View My Work ↗</a>
+                <a href="#about" class="outline-btn">Discover More</a>
+            </div>
+
+            <div class="hero-info">
+                <div>
+                    <h3>B.Tech</h3>
+                    <p>Computer Science</p>
+                </div>
+                <div>
+                    <h3>Creative</h3>
+                    <p>Problem Solver</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="photo-frame">
+            
+                <img src="images/myphoto.jpg" alt="Nipun Sahu">
+            </div>
+            <div class="photo-label">
+                <span>01</span>
+                <p>Student / Developer</p>
+            </div>
+            <div class="circle">NS</div>
+        </div>
+        
+    <div class="social-links">
+    <a href="https://www.linkedin.com/in/nipun-sahu-12374039b" target="_blank">
+        <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+
+    <a href="https://github.com/nipun9889" target="_blank">
+        <i class="fab fa-github"></i> GitHub
+    </a>
+</div>
+
+</div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+
+        <div class="section-label">01 — ABOUT ME</div>
+
+        <div class="about-layout">
+            <h2>
+                Curious mind.<br>
+                <span>Creative approach.</span>
+            </h2>
+
+            <div class="about-text">
+                <p>
+                    My name is Nipun Sahu. I am pursuing B.Tech
+                    in Computer Science and Engineering.
+                </p>
+
+                <p>
+                    I enjoy exploring technology, learning
+                    programming and developing websites.
+                    I believe in learning by building real projects.
+                </p>
+
+                <p>
+                    My goal is to improve my technical knowledge
+                    and become a skilled developer.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section class="skills section" id="skills">
+
+        <div class="section-label">02 — MY TOOLKIT</div>
+
+        <h2 class="section-title">
+            Skills I'm <span>building.</span>
+        </h2>
+
+        <div class="skill-list">
+
+            <div class="skill-item">
+                <span>01</span>
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-item">
+                <span>02</span>
+                <h3>CSS</h3>
+                <p>Web Design</p>
+            </div>
+
+            <div class="skill-item">
+                <span>03</span>
+                <h3>C / C++</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-item">
+                <span>04</span>
+                <h3>JavaScript</h3>
+                <p>Currently Learning</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- certificates -->
+
+    <style>
+        .certificates-section {
+            min-height: 100vh;
+            padding: 130px 8% 60px;
+        }
+
+        .certificate-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .certificate-card {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(100,150,255,0.35);
+            border-radius: 15px;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .certificate-card:hover {
+            transform: translateY(-7px);
+            border-color: #38a5ff;
+        }
+
+        .certificate-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: contain;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .certificate-card h3 {
+            color: white;
+            margin-top: 18px;
+        }
+
+        .certificate-card p {
+            color: #aaa;
+            margin-top: 8px;
+        }
+
+        .certificate-tag {
+            color: #38a5ff;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        .view-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 9px 18px;
+            background: #278cff;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .view-btn:hover {
+            background: #0066cc;
+        }
+
+        @media(max-width: 700px) {
+            .certificate-container {
+                grid-template-columns: 1fr;
+            }
+
+            .certificates-section {
+                padding: 110px 5% 40px;
+            }
+        }
+    </style>
+
+    <section class="certificates-section">
+
+        <p class="certificate-tag">
+            06 — MY ACHIEVEMENTS
+        </p>
+
+        <h1>
+            Certificates & <span>Achievements.</span>
+        </h1>
+
+        <p>
+            My learning journey and professional achievements.
+        </p>
+
+        <div class="certificate-container">
+
+            <!-- Certificate 1 -->
+            <div class="certificate-card">
+
+                <img src="images/certificate1.jpeg"
+                     alt="HTML Certificate">
+
+                <h3>Hackathon participation Certificate</h3>
+
+                <p>
+                    Successfully participation in the hackathon - The Language
+                    course from Infosys Springboard.
+                </p>
+
+                <div class="certificate-tag">
+                    WEB DEVELOPMENT
+                </div>
+
+                <a href="images/certificate1.jpeg"
+                   target="_blank"
+                   class="view-btn">
+                    View Certificate
+                </a>
+
+            </div>
+
+            <!-- Certificate 2 -->
+            <div class="certificate-card">
+
+                <img src="images/certificates2.jpeg"
+                     alt="Certificate 2">
+
+                <h3>Certificate 2</h3>
+
+                <p>
+                    Successfully completed the course.
+                </p>
+
+                <div class="certificate-tag">
+                    LEARNING & DEVELOPMENT
+                </div>
+
+                <a href="images/certificates2.jpeg"
+                   target="_blank"
+                   class="view-btn">
+                    View Certificate
+                </a>
+
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-card">
+
+                <img src="images/certificates3.jpeg"
+                     alt="Certificate 3">
+
+                <h3>Certificate 3</h3>
+
+                <p>
+                    Successfully completed the course.
+                </p>
+
+                <div class="certificate-tag">
+                    LEARNING & DEVELOPMENT
+                </div>
+
+                <a href="images/certificates3.jpeg"
+                   target="_blank"
+                   class="view-btn">
+                    View Certificate
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+
+        <div class="section-label">03 — SELECTED WORK</div>
+
+        <div class="project-heading">
+            <h2 class="section-title">
+                Ideas into <span>projects.</span>
+            </h2>
+            <p>A few things I have been learning and building.</p>
+        </div>
+
+        <div class="project-list">
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span>PROJECT 01</span>
+                    <span>WEB DEVELOPMENT</span>
+                </div>
+                <div class="project-visual visual-one">🌐</div>
+                <h3>Personal Portfolio</h3>
+                <p>A website to introduce myself and showcase my work.</p>
+                <div class="project-bottom">
+                    <span>HTML / CSS</span>
+                    <span>↗</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span>PROJECT 02</span>
+                    <span>WEB DEVELOPMENT</span>
+                </div>
+                <div class="project-visual visual-two">🏗️</div>
+                <h3>Construction Website</h3>
+                <p>A digital platform for a building material business.</p>
+                <div class="project-bottom">
+                    <span>HTML / CSS</span>
+                    <span>↗</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span>PROJECT 03</span>
+                    <span>PROGRAMMING</span>
+                </div>
+                <div class="project-visual visual-three">⌨️</div>
+                <h3>C++ Programs</h3>
+                <p>Learning object-oriented programming through practice.</p>
+                <div class="project-bottom">
+                    <span>C++ / OOP</span>
+                    <span>↗</span>
+                </div>
+            </article>
+<div class="project-card">
+    <h3>All Construction Materials</h3>
+    <p>My Building Material Website</p>
+
+    <a href="https://github.com/nipun9889/building-material-website" target="_blank">
+        View Project
+    </a>
+</div>
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section class="education section">
+
+        <div class="section-label">04 — MY JOURNEY</div>
+
+        <h2 class="section-title">
+            Education & <span>learning.</span>
+        </h2>
+
+       
+        <div class="education-container">
+
+    <div class="education-card">
+        <span>01 — CURRENTLY PURSUING</span>
+        <h3>Bachelor of Technology</h3>
+        <h4>Computer Science and Engineering</h4>
+        <p>
+            Currently pursuing B.Tech and learning
+            programming, software development and
+            computer science fundamentals.
+        </p>
+    </div>
+
+    <div class="education-card">
+        <span>02 — TECHNICAL LEARNING</span>
+        <h3>Technical Skills</h3>
+        <h4>Programming & Web Development</h4>
+        <p>
+            Learning C, C++, HTML, CSS, JavaScript
+            and modern web development technologies.
+        </p>
+    </div>
+
+    <div class="education-card">
+        <span>03 — FUTURE GOAL</span>
+        <h3>Continuous Learning</h3>
+        <h4>Software Developer</h4>
+        <p>
+            Improving technical knowledge by building
+            real-world projects and learning new
+            technologies.
+        </p>
+    </div>
+
+</div>
+
+    </section>
+
+   <section class="contact-section">
+
+    <p class="section-label">05 — CONTACT</p>
+
+    <h1>
+        Let's create<br>
+        something <span>great.</span>
+    </h1>
+
+    <p class="contact-description">
+        Have an idea or want to connect?
+        Feel free to get in touch.
+    </p>
+
+    <div class="contact-box">
+
+        <h2>Contact Me</h2>
+<hr>
+        <div class="contact-info">
+
+            <p>
+                <span>✉️ Email:</span>
+                <a  href="mailto:nipunsahu700@gmail.com" style=" font-weight: 200; font-size: large;" >
+                    nipunsahu700@gmail.com
+                </a>
+            </p>
+            
+
+            <p>
+                <span>📞 Phone:</span>
+                <a href="tel:8176008087" style=" font-weight: 200; font-size: large;" >
+                    8176008087
+                </a>
+            </p>
+<hr>
+            <p>
+                <span>📍 Location:</span>
+                Indore, MP, India
+            </p>
+
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/nipun-sahu-12374039b" target="_blank" style="background-color: #0077b5; color: white; padding: 10px 20px; text-decoration: none; margin: 5px;">LinkedIn</a>
+            <a href="https://github.com/nipun9889" target="_blank" style="background-color: #414040; color: white; padding: 10px 20px; text-decoration: none; margin: 5px;">GitHub</a>
+            <a href="images/image.png" target="_blank" style="background-color: #1da1f2; color: white; padding: 10px 20px; text-decoration: none; margin: 5px;">Resume</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">NS<span>.</span></a>
+        <p>Designed and developed by Nipun Sahu.</p>
+    </footer>
+
+</body>
+</html>
